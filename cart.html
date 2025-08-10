@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Furniture Store</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .image-section {
+            text-align: center;
+        }
+        .image-section img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        h1 {
+            margin-top: 20px;
+            font-size: 28px;
+            color: #333;
+        }
+        .price {
+            font-size: 24px;
+            color: #e67e22;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .description {
+            margin: 20px 0;
+            line-height: 1.6;
+            color: #555;
+        }
+        .details {
+            margin: 20px 0;
+        }
+        .details table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .details table th, .details table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .btn-container {
+            margin-top: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .btn:hover {
+            background: #219150;
+        }
+        .btn-cart {
+            background: #f39c12;
+        }
+        .btn-cart:hover {
+            background: #d78b0e;
+        }
+       
+        .similar-section {
+            margin-top: 40px;
+        }
+        .similar-section h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .similar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            text-align: center;
+            padding: 10px;
+        }
+        .card img {
+            width:200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .card h3 {
+            font-size: 16px;
+            margin: 10px 0;
+            color: #333;
+        }
+        .card p {
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .card a {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #27ae60;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+        .card a:hover {
+            background: #219150;
+        }
+     
+    </style>
+</head>
+<body>
+
+    <h2>Your Shopping Cart</h2>
+     <div class="similar-section">
+            <div class="similar-grid">
+                <div class="card">
+                    <img src="18.jpeg" alt="Wooden Armchair">
+                    <h3>Wooden Armchair</h3>
+                    <p>₹ 9,499</p>
+                    <a href="#">Buy</a>
+                </div>
+                <div class="card">
+                    <img src="10.jpeg" alt="Coffee Table">
+                    <h3>Classic Coffee Table</h3>
+                    <p>₹ 5,999</p>
+                    <a href="#">Buy</a>
+                </div>
+                <div class="card">
+                    <img src="19.jpeg" alt="King Size Bed">
+                    <h3>King Size Bed</h3>
+                    <p>₹ 19,999</p>
+                    <a href="#">Buy</a>
+                </div>
+                 <div class="card">
+        <img src="8.jpeg"/>
+        <h3>5-Seater Sofa</h3>
+        <p class="price">₹8,999</p>
+        <a class="btn" href="view.html">Buy</a>
+   
+            </div>
+        </div>
+
+    <button class="card"><a href="index.html">BACK</a></button>
+
+</body>
+</html>

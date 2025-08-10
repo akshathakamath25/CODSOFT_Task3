@@ -1,0 +1,306 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f4f4f4;
+    padding: 10px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #ff6600;
+}
+
+header p {
+    font-style: italic;
+    color: black;
+}
+nav {
+    display: flex;
+    justify-content: flex-end; 
+    background: #f4f4f4;      
+    padding-left:50px;
+    padding-right: 100px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #ff6600;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #ff6600;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    color: white;
+    padding: 10px;
+    display: block;
+}
+
+.navbar ul li:hover .drop {
+    display: block;
+}
+
+.drop {
+    display: none;
+    position: absolute;
+    background: #ff6600;
+    top: 100%;
+    left: 0;
+}
+
+.drop a {
+    color: white;
+    padding: 8px 12px;
+    display: block;
+}
+
+.trending {
+    padding-top: 100px;
+    text-align: center;
+}
+
+.slideshow {
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.slideshow .slide {
+    display: inline-block;
+}
+
+.slideshow img {
+    width: 250px;
+    height: auto;
+    margin: 0 10px;
+}
+.slideshow {
+    display: flex;
+    animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+footer {
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 10px;
+}
+
+.footer-links div {
+    text-align: left;
+}
+
+.footer-links a {
+    display: block;
+    color:  #ff6600;
+    text-decoration: none;
+    margin: 5px 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+.site-header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand {
+  font-size: 1.5em;
+  color: #ff6600;
+}
+
+.top-links {
+  float: right;
+}
+
+.top-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #555;
+}
+
+.top-links a:hover {
+  color: #000;
+}
+
+.page-title {
+  margin-top: 20px;
+  font-size: 1.8em;
+}
+
+.lead {
+  color: #666;
+  margin: 8px 0 20px;
+}
+
+.filters {
+  margin-bottom: 20px;
+}
+
+.chip {
+  padding: 6px 12px;
+  margin: 0 5px;
+  background-color: #eee;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background-color: #ddd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.card img {
+  max-width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 10px 0;
+  font-size: 1em;
+}
+
+.price {
+  color: #ff6600;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: #ff6600;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #e65c00;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 15px 0;
+  border-top: 1px solid #ddd;
+  margin-top: 30px;
+  background-color: #fff;
+}
+
+.site-footer p {
+  color: #666;
+  font-size: 0.9em;
+
+}
+.login-container {
+  background: white;
+  padding: 50px 60px;   
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 1500px;    
+  margin: 60px auto;   
+  text-align: center;
+}
+
+.login-container form {
+  display: flex;
+  justify-content: center;
+}
+
+.login-container input[type="text"] {
+  width: 100%;
+  max-width: 500px;  
+  padding: 18px 25px;  
+  margin: 0;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 20px;      
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input[type="text"]:focus {
+  border-color: #ff6600;
+  outline: none;
+}
+.img1 {
+  display: flex;
+  align-items: center;  
+  justify-content: center; 
+  gap: 15px; 
+}
+
+.img1 img {
+  width: 60px;      
+  height: auto;
+  border-radius: 50%; 
+  margin-left: 0;  
+}
+
+.img1 h1 {
+  margin: 0;
+  color: #ff6600;
+  font-size: 2.5rem; 
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Item Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .image-section {
+            text-align: center;
+        }
+        .image-section img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        h1 {
+            margin-top: 20px;
+            font-size: 28px;
+            color: #333;
+        }
+        .price {
+            font-size: 24px;
+            color: #e67e22;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .description {
+            margin: 20px 0;
+            line-height: 1.6;
+            color: #555;
+        }
+        .details {
+            margin: 20px 0;
+        }
+        .details table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .details table th, .details table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .btn-container {
+            margin-top: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .btn:hover {
+            background: #219150;
+        }
+        .btn-cart {
+            background: #f39c12;
+        }
+        .btn-cart:hover {
+            background: #d78b0e;
+        }
+        /* Similar Items */
+        .similar-section {
+            margin-top: 40px;
+        }
+        .similar-section h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .similar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            text-align: center;
+            padding: 10px;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .card h3 {
+            font-size: 16px;
+            margin: 10px 0;
+            color: #333;
+        }
+        .card p {
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .card a {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #27ae60;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+        .card a:hover {
+            background: #219150;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="image-section">
+            <img src="8.jpeg" alt="Luxury Wooden Sofa">
+        </div>
+        <h1>5 Seater Sofa</h1>
+        <div class="price">₹ 8,999</div>
+        <div class="description">
+            This premium luxury is crafted from high-quality teak wood and upholstered with soft linen fabric. 
+            Designed for comfort and elegance, it perfectly blends with modern and traditional interiors.
+        </div>
+        <div class="details">
+            <h2>Product Details</h2>
+            <table>
+                <tr>
+                    <th>Material</th>
+                    <td>Teak Wood, Linen Fabric</td>
+                </tr>
+                <tr>
+                    <th>Dimensions</th>
+                    <td>Length: 210cm, Width: 85cm, Height: 90cm</td>
+                </tr>
+                <tr>
+                    <th>Color</th>
+                    <td>Royal Blue</td>
+                </tr>
+                <tr>
+                    <th>Weight</th>
+                    <td>102 kg</td>
+                </tr>
+                <tr>
+                    <th>Warranty</th>
+                    <td>3 Years</td>
+                </tr>
+            </table>
+        </div>
+        <div class="btn-container">
+            <a href="#" class="btn">Buy Now</a>
+            <a href="cart.html" class="btn btn-cart">Add to Cart</a>
+        </div>
+        <div class="similar-section">
+            <h2>Similar Items</h2>
+            <div class="similar-grid">
+                <div class="card">
+                    <img src="18.jpeg" alt="Wooden Armchair">
+                    <h3>Wooden Armchair</h3>
+                    <p>₹ 9,499</p>
+                    <a href="#">View</a>
+                </div>
+                <div class="card">
+                    <img src="10.jpeg" alt="Coffee Table">
+                    <h3>Classic Coffee Table</h3>
+                    <p>₹ 5,999</p>
+                    <a href="#">View</a>
+                </div>
+                <div class="card">
+                    <img src="19.jpeg" alt="King Size Bed">
+                    <h3>King Size Bed</h3>
+                    <p>₹ 19,999</p>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
